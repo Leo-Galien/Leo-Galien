@@ -9,7 +9,7 @@ Actuellement etudiant en **BUT informatique** a l'**IUT Robert Schuman**, Illkir
 
 ### Projets persos:
   - Site de gestion de stocks/ventes ( ~10% )
-  - [nuit de l'info 2026][https://github.com/Mcolerique/fatigue_inc-mentale]
+  - [nuit de l'info 2026](https://github.com/Mcolerique/fatigue_inc-mentale)
 
 Contact: leo.galien114@gmail.com
 
