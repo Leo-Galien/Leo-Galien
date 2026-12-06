@@ -12,4 +12,3 @@ Actuellement etudiant en **BUT informatique** a l'**IUT Robert Schuman**, Illkir
 
 Contact: leo.galien114@gmail.com
 
-##Thanks for stopping by!
